@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Médicaments — Aide-soignant & Infirmier</title>
+<meta name="description" content="Les médicaments principaux, leurs effets, surveillances aide-soignant et points de vigilance infirmier.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">CAP AIDE-SOIGNANT · DEAS · IFSI</p>
+    <h1>Les médicaments principaux</h1>
+    <p class="sub">Leurs effets, ce que l’aide-soignant observe et transmet, et les vigilances à connaître plus tard comme infirmier.</p>
+    <div class="searchbar">
+      <input id="search" type="search" placeholder="Rechercher : paracétamol, insuline, anticoagulant, chute, douleur…">
+    </div>
+    <div class="filters" id="filters"></div>
+    <p class="count" id="count"></p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="alert">
+    <strong>⚠️ Cadre de rôle.</strong>
+    L’aide-soignant ne prescrit pas et n’administre pas les médicaments : il observe, aide à la prise quand c’est prévu au plan de soins et sous responsabilité infirmière, et transmet. L’infirmier prépare, administre et surveille selon la prescription. Ce site est un support de révision, pas un guide de prescription. En cas de doute : prescription, Vidal / base de données officielle, pharmacien, médecin.
+  </section>
+
+  <section class="grid" id="grid"></section>
+
+  <section class="panel">
+    <h2>Les 5 réflexes avant toute prise</h2>
+    <ol>
+      <li><strong>Bonne personne</strong> : identité vérifiée, pas d’échange entre résidents.</li>
+      <li><strong>Bon médicament</strong> : nom, forme, aspect habituel.</li>
+      <li><strong>Bonne dose</strong> : quantité prévue, pas de comprimé « en plus ».</li>
+      <li><strong>Bon moment</strong> : heure, avant / pendant / après repas si précisé.</li>
+      <li><strong>Bonne voie</strong> : bouche, patch, inhalation… et prise réellement avalée, pas cachée.</li>
+    </ol>
+    <p>Après la prise : observer effet, douleur, somnolence, chute, nausées, éruption, saignement, et transmettre tout changement.</p>
+  </section>
+
+  <section class="panel">
+    <h2>Signes d’alerte à transmettre immédiatement</h2>
+    <div class="tags">
+      <span>Chute / malaise</span><span>Saignement inhabituel</span><span>Difficulté à respirer</span>
+      <span>Gonflement lèvres / langue</span><span>Somnolence anormale</span><span>Confusion brutale</span>
+      <span>Fièvre + éruption</span><span>Vomissements répétés</span><span>Douleur thoracique</span>
+      <span>Hypoglycémie : sueurs, tremblements, faim, confusion</span>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Support de révision créé pour Noah — aide-soignant aujourd’hui, infirmier demain. Sources à consulter pour vérifier : Vidal, ANSM, HAS, base de données publique des médicaments.</p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
